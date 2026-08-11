@@ -1,0 +1,1 @@
+{"name":"Clabbi's Money","short_name":"Clabbi's","description":"Personal finance manager — budget, track, save","start_url":"/","display":"standalone","background_color":"#F0F6FF","theme_color":"#1976D2","lang":"en","scope":"/clabbis-money/","orientation":"portrait","icons":[{"src":"icon.svg","sizes":"512x512","type":"image/svg+xml","purpose":"any maskable"}]}
