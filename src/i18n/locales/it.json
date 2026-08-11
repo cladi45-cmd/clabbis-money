@@ -1,0 +1,165 @@
+{
+  "app": {
+    "name": "Clabbi's Money",
+    "tagline": "Gestione Finanze Personali"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "addExpense": "Aggiungi",
+    "budget": "Budget",
+    "pots": "Fondi",
+    "settings": "Impostazioni",
+    "history": "Storico",
+    "transactions": "Registri"
+  },
+  "dashboard": {
+    "title": "Panoramica",
+    "currentPeriod": "Periodo Attuale",
+    "remainingDays": "{{days}} giorni rimasti",
+    "closePeriod": "Chiudi Periodo Anticipatamente",
+    "closeConfirm": "Sei sicuro di voler chiudere questo periodo in anticipo? I budget non utilizzati saranno trasferiti ai fondi corrispondenti.",
+    "quickAdd": "Aggiungi Spesa",
+    "trends": "Tendenze di Spesa",
+    "dailyAvg": "Media Giornaliera",
+    "projectedTotal": "Totale Previsto",
+    "spentSoFar": "Speso Finora",
+    "budgetLeft": "Budget Rimanente"
+  },
+  "categories": {
+    "emergencies": "Emergenze",
+    "foodHome": "Cibo & Casa",
+    "vacations": "Vacanze",
+    "miscellaneous": "Varie"
+  },
+  "addExpense": {
+    "title": "Aggiungi Spesa",
+    "amount": "Importo",
+    "category": "Categoria",
+    "note": "Aggiungi una nota (opzionale)",
+    "notePlaceholder": "Scrivi qualcosa...",
+    "date": "Data",
+    "save": "Salva Spesa",
+    "saved": "Spesa salvata!",
+    "amountRequired": "Inserisci un importo"
+  },
+  "budget": {
+    "title": "Gestione Budget",
+    "monthlySalary": "Stipendio Mensile",
+    "allocated": "Assegnato",
+    "remaining": "Rimanente da assegnare",
+    "save": "Salva Budget",
+    "saved": "Budget aggiornato!",
+    "overAllocated": "L'assegnazione totale supera lo stipendio!"
+  },
+  "pots": {
+    "title": "Fondi",
+    "savings": {
+      "name": "Fondo Risparmio",
+      "source": "Da: Emergenze + Cibo & Casa rimanenti",
+      "empty": "Nessun risparmio",
+      "history": "Storico Depositi"
+    },
+    "leisure": {
+      "name": "Fondo Svago",
+      "source": "Da: Vacanze + Varie rimanenti",
+      "empty": "Nessun fondo svago",
+      "withdraw": "Preleva",
+      "history": "Storico Prelievi"
+    },
+    "withdraw": {
+      "title": "Preleva Fondi",
+      "amount": "Importo Prelievo",
+      "note": "Nota (opzionale)",
+      "confirm": "Conferma Prelievo",
+      "insufficient": "Saldo insufficiente",
+      "success": "Prelievo effettuato!",
+      "available": "Saldo Disponibile",
+      "button": "Preleva"
+    },
+    "noCategories": "Nessuna categoria"
+  },
+  "history": {
+    "title": "Storico",
+    "empty": "Nessuna cronologia",
+    "emptyHint": "I registri dei regolamenti appariranno qui dopo la chiusura del primo periodo",
+    "settlement": "Regolamento Periodo",
+    "transferredTo": "Trasferito a",
+    "categoriesSpent": "Spese per Categoria"
+  },
+  "settings": {
+    "title": "Impostazioni",
+    "language": "Lingua",
+    "currency": "Valuta",
+    "periodDays": "Giorni del Periodo",
+    "days": "giorni",
+    "categories": "Categorie",
+    "addCategory": "Aggiungi",
+    "catName": "Nome categoria",
+    "manageCategories": "Gestisci Categorie",
+    "resetCategories": "Ripristina",
+    "backup": "Backup & Ripristino",
+    "exportData": "Esporta Backup",
+    "importData": "Importa Backup",
+    "tutorial": "Tutorial",
+    "viewTutorial": "Visualizza Tutorial",
+    "reset": {
+      "title": "Ripristina App",
+      "description": "Cancella tutti i dati e ripristina lo stato iniziale. Questa azione non può essere annullata.",
+      "button": "Cancella Tutti i Dati",
+      "confirm": "Sei sicuro di voler cancellare tutti i dati? Questa azione non può essere annullata!",
+      "done": "Tutti i dati sono stati cancellati"
+    },
+    "languageOptions": {
+      "zh": "中文",
+      "en": "English",
+      "it": "Italiano"
+    },
+    "currencyOptions": {
+      "CNY": "¥ Renminbi",
+      "USD": "$ Dollaro USA",
+      "EUR": "€ Euro"
+    }
+  },
+  "common": {
+    "save": "Salva",
+    "cancel": "Annulla",
+    "confirm": "Conferma",
+    "delete": "Elimina",
+    "close": "Chiudi",
+    "today": "Oggi",
+    "total": "Totale",
+    "remaining": "Rimanente",
+    "loading": "Caricamento...",
+    "spent": "Speso",
+    "budget": "Budget",
+    "totalIn": "Totale Entrate",
+    "totalOut": "Totale Uscite"
+  },
+  "period": {
+    "closed": "Chiuso",
+    "active": "Attivo",
+    "earlyClose": "Chiusura Anticipata",
+    "autoClose": "Chiusura Automatica"
+  },
+  "transactions": {
+    "title": "Transazioni",
+    "empty": "Nessuna transazione",
+    "noPeriod": "Imposta prima il budget",
+    "deleteTitle": "Elimina Transazione",
+    "deleteConfirm": "Sei sicuro di voler eliminare questa transazione?"
+  },
+  "onboarding": {
+    "welcomeTitle": "Benvenuto in Clabbi's Money",
+    "welcomeDesc": "Un semplice gestore di finanze personali. Assegna il tuo reddito alle categorie di budget, traccia ogni spesa e lascia che i fondi rimanenti fluiscano automaticamente.",
+    "budgetTitle": "Imposta il Tuo Budget",
+    "budgetDesc": "Inserisci il tuo reddito mensile nella pagina Budget, poi distribuiscilo tra le categorie. Personalizza nomi, emoji e il fondo di destinazione.",
+    "expenseTitle": "Traccia Ogni Spesa",
+    "expenseDesc": "Hai fatto un acquisto? Apri Aggiungi Spesa, inserisci l'importo, scegli una categoria e salva. Usa la tastiera nativa del telefono.",
+    "potsTitle": "Liquidazione Automatica",
+    "potsDesc": "Alla fine del periodo, il budget rimanente di ogni categoria fluisce nel fondo risparmio o svago. Puoi prelevare da entrambi in qualsiasi momento.",
+    "startTitle": "Inizia il Tuo Percorso",
+    "startDesc": "Controlla regolarmente le tendenze di spesa. Esporta backup per sicurezza. Costruiamo insieme abitudini finanziarie migliori!",
+    "next": "Avanti",
+    "getStarted": "Inizia"
+  }
+}

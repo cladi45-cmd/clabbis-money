@@ -1,0 +1,166 @@
+{
+  "app": {
+    "name": "Clabbi's Money",
+    "tagline": "Personal Finance Manager"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "addExpense": "Add",
+    "budget": "Budget",
+    "pots": "Pots",
+    "settings": "Settings",
+    "history": "History",
+    "transactions": "Records"
+  },
+  "dashboard": {
+    "title": "Overview",
+    "currentPeriod": "Current Period",
+    "remainingDays": "{{days}} days left",
+    "closePeriod": "Close Period Early",
+    "closeConfirm": "Are you sure you want to close this period early? Unused budgets will be transferred to the corresponding pots.",
+    "quickAdd": "Add Expense",
+    "trends": "Spending Trends",
+    "dailyAvg": "Daily Average",
+    "projectedTotal": "Projected Total",
+    "spentSoFar": "Spent So Far",
+    "budgetLeft": "Budget Left"
+  },
+  "categories": {
+    "emergencies": "Emergencies",
+    "foodHome": "Food & Home",
+    "vacations": "Vacations",
+    "miscellaneous": "Miscellaneous"
+  },
+  "addExpense": {
+    "title": "Add Expense",
+    "amount": "Amount",
+    "category": "Category",
+    "note": "Add a note (optional)",
+    "notePlaceholder": "Write something...",
+    "date": "Date",
+    "save": "Save Expense",
+    "saved": "Expense saved!",
+    "amountRequired": "Please enter an amount"
+  },
+  "budget": {
+    "title": "Budget Management",
+    "monthlySalary": "Monthly Salary",
+    "allocated": "Allocated",
+    "remaining": "Remaining to allocate",
+    "save": "Save Budget",
+    "saved": "Budget updated!",
+    "overAllocated": "Total allocation exceeds salary!"
+  },
+  "pots": {
+    "title": "Money Pots",
+    "savings": {
+      "name": "Savings Pot",
+      "source": "From: Emergencies + Food & Home leftovers",
+      "empty": "No savings yet",
+      "history": "Deposit History"
+    },
+    "leisure": {
+      "name": "Leisure Pot",
+      "source": "From: Vacations + Miscellaneous leftovers",
+      "empty": "No leisure funds yet",
+      "withdraw": "Withdraw",
+      "history": "Withdrawal History"
+    },
+    "withdraw": {
+      "title": "Withdraw Funds",
+      "amount": "Withdrawal Amount",
+      "note": "Note (optional)",
+      "confirm": "Confirm Withdrawal",
+      "insufficient": "Insufficient balance",
+      "success": "Withdrawal successful!",
+      "available": "Available Balance",
+      "button": "Withdraw"
+    },
+    "noCategories": "No categories"
+  },
+  "history": {
+    "title": "History",
+    "empty": "No history yet",
+    "emptyHint": "Settlement records will appear here after your first period closes",
+    "settlement": "Period Settlement",
+    "transferredTo": "Transferred to",
+    "categoriesSpent": "Category Spending"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "currency": "Currency",
+    "periodDays": "Work Period Days",
+    "days": "days",
+    "categories": "Categories",
+    "addCategory": "Add",
+    "catName": "Category name",
+    "manageCategories": "Manage Categories",
+    "resetCategories": "Reset",
+    "backup": "Backup & Restore",
+    "exportData": "Export Backup",
+    "importData": "Import Backup",
+    "tutorial": "Tutorial",
+    "viewTutorial": "View Tutorial",
+    "reset": {
+      "title": "Reset App",
+      "description": "Clear all data and restore to initial state. This cannot be undone.",
+      "button": "Reset All Data",
+      "confirm": "Are you sure you want to clear all data? This cannot be undone!",
+      "done": "All data has been cleared"
+    },
+    "languageOptions": {
+      "zh": "中文",
+      "en": "English",
+      "it": "Italiano"
+    },
+    "currencyOptions": {
+      "CNY": "¥ Renminbi",
+      "USD": "$ US Dollar",
+      "EUR": "€ Euro"
+    }
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "close": "Close",
+    "today": "Today",
+    "total": "Total",
+    "remaining": "Remaining",
+    "loading": "Loading...",
+    "loading": "Loading...",
+    "spent": "Spent",
+    "budget": "Budget",
+    "totalIn": "Total In",
+    "totalOut": "Total Out"
+  },
+  "period": {
+    "closed": "Closed",
+    "active": "Active",
+    "earlyClose": "Early Close",
+    "autoClose": "Auto Close"
+  },
+  "transactions": {
+    "title": "Transactions",
+    "empty": "No transactions yet",
+    "noPeriod": "Set up your budget first",
+    "deleteTitle": "Delete Transaction",
+    "deleteConfirm": "Are you sure you want to delete this transaction?"
+  },
+  "onboarding": {
+    "welcomeTitle": "Welcome to Clabbi's Money",
+    "welcomeDesc": "A simple personal finance manager. Allocate your income to budget categories, track every expense, and let leftover funds flow to the right places automatically.",
+    "budgetTitle": "Set Your Budget",
+    "budgetDesc": "Enter your monthly income on the Budget page, then split it across categories. Customize names, emojis, and which pot each category funds go to.",
+    "expenseTitle": "Track Every Expense",
+    "expenseDesc": "Made a purchase? Open the Add Expense page, enter the amount, pick a category, and save. Uses your phone's native keyboard for quick input.",
+    "potsTitle": "Automatic Fund Settlement",
+    "potsDesc": "When a period ends, leftover budget from each category flows into its savings or leisure pot. You can withdraw from either pot anytime.",
+    "startTitle": "Start Your Journey",
+    "startDesc": "Check spending trends regularly to understand your habits. Export backups for safety. Let's build better money habits together!",
+    "next": "Next",
+    "getStarted": "Get Started"
+  }
+}

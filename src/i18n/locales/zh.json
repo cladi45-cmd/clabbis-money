@@ -1,0 +1,165 @@
+{
+  "app": {
+    "name": "Clabbi's Money",
+    "tagline": "个人财务管理"
+  },
+  "nav": {
+    "dashboard": "总览",
+    "addExpense": "记账",
+    "budget": "预算",
+    "pots": "资金池",
+    "settings": "设置",
+    "history": "历史",
+    "transactions": "记录"
+  },
+  "dashboard": {
+    "title": "财务总览",
+    "currentPeriod": "当前周期",
+    "remainingDays": "剩余 {{days}} 天",
+    "closePeriod": "提前关账",
+    "closeConfirm": "确定要提前结束当前周期吗？未用完的预算将自动转入对应的资金池。",
+    "quickAdd": "记一笔",
+    "trends": "消费趋势",
+    "dailyAvg": "日均花费",
+    "projectedTotal": "预估周期总额",
+    "spentSoFar": "已消费",
+    "budgetLeft": "剩余预算"
+  },
+  "categories": {
+    "emergencies": "紧急预备金",
+    "foodHome": "餐饮与居家",
+    "vacations": "度假旅游",
+    "miscellaneous": "杂项开销"
+  },
+  "addExpense": {
+    "title": "记录支出",
+    "amount": "金额",
+    "category": "选择类别",
+    "note": "添加备注（可选）",
+    "notePlaceholder": "写点什么...",
+    "date": "日期",
+    "save": "保存支出",
+    "saved": "支出已保存！",
+    "amountRequired": "请输入金额"
+  },
+  "budget": {
+    "title": "预算管理",
+    "monthlySalary": "月薪总额",
+    "allocated": "已分配",
+    "remaining": "剩余待分配",
+    "save": "保存预算",
+    "saved": "预算已更新！",
+    "overAllocated": "分配总额超过月薪！"
+  },
+  "pots": {
+    "title": "资金池",
+    "savings": {
+      "name": "储蓄资金池",
+      "source": "来源：紧急预备金 + 餐饮与居家 剩余",
+      "empty": "暂无储蓄",
+      "history": "转入记录"
+    },
+    "leisure": {
+      "name": "娱乐资金池",
+      "source": "来源：度假旅游 + 杂项开销 剩余",
+      "empty": "暂无娱乐资金",
+      "withdraw": "支取资金",
+      "history": "支取记录"
+    },
+    "withdraw": {
+      "title": "支取资金",
+      "amount": "支取金额",
+      "note": "备注（可选）",
+      "confirm": "确认支取",
+      "insufficient": "余额不足",
+      "success": "支取成功！",
+      "available": "可用余额",
+      "button": "支取"
+    },
+    "noCategories": "暂无类别"
+  },
+  "history": {
+    "title": "历史记录",
+    "empty": "暂无历史记录",
+    "emptyHint": "完成第一个周期结算后，记录将显示在这里",
+    "settlement": "周期结算",
+    "transferredTo": "转入",
+    "categoriesSpent": "各类别支出"
+  },
+  "settings": {
+    "title": "设置",
+    "language": "语言",
+    "currency": "货币",
+    "periodDays": "工作周期天数",
+    "days": "天",
+    "categories": "预算类别",
+    "addCategory": "新增",
+    "catName": "类别名称",
+    "manageCategories": "管理预算类别",
+    "resetCategories": "重置",
+    "backup": "数据备份与恢复",
+    "exportData": "导出备份",
+    "importData": "导入备份",
+    "tutorial": "使用教程",
+    "viewTutorial": "查看使用教程",
+    "reset": {
+      "title": "重置应用",
+      "description": "清除所有数据，恢复到初始状态。此操作不可撤销。",
+      "button": "重置所有数据",
+      "confirm": "确定要清除所有数据吗？此操作不可撤销！",
+      "done": "所有数据已清除"
+    },
+    "languageOptions": {
+      "zh": "中文",
+      "en": "English",
+      "it": "Italiano"
+    },
+    "currencyOptions": {
+      "CNY": "¥ 人民币",
+      "USD": "$ 美元",
+      "EUR": "€ 欧元"
+    }
+  },
+  "common": {
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "delete": "删除",
+    "close": "关闭",
+    "today": "今天",
+    "total": "合计",
+    "remaining": "剩余",
+    "loading": "加载中...",
+    "spent": "已花",
+    "budget": "预算",
+    "totalIn": "总存入",
+    "totalOut": "总取出"
+  },
+  "period": {
+    "closed": "已结算",
+    "active": "进行中",
+    "earlyClose": "提前关账",
+    "autoClose": "自动关账"
+  },
+  "transactions": {
+    "title": "交易记录",
+    "empty": "暂无记录",
+    "noPeriod": "请先设置预算",
+    "deleteTitle": "删除交易",
+    "deleteConfirm": "确定要删除这笔交易吗？"
+  },
+  "onboarding": {
+    "welcomeTitle": "欢迎使用 Clabbi's Money",
+    "welcomeDesc": "一款简单好用的个人财务管理工具。将收入分配到预算类别，追踪每一笔支出，让闲钱自动归集。",
+    "budgetTitle": "设置你的预算",
+    "budgetDesc": "在预算页面设定月收入，然后分配给你的各个类别。你还可以自定义类别名称、emoji 图标，以及它们分别流向哪个资金池。",
+    "expenseTitle": "记录每一笔支出",
+    "expenseDesc": "花了一笔钱？打开记账页面，输入金额、选择类别，轻松保存。支持手机原生键盘，快速又方便。",
+    "potsTitle": "资金自动归集",
+    "potsDesc": "周期结束时，每个类别未用完的预算会自动归集到对应的资金池。储蓄池的钱可以随时提取，灵活掌控。",
+    "startTitle": "开始你的财务之旅",
+    "startDesc": "定期查看消费趋势，了解花钱习惯。数据可以导出备份，安全无忧。让我们一起养成更好的理财习惯吧！",
+    "next": "下一步",
+    "getStarted": "开始使用"
+  }
+}

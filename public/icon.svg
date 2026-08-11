@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="pigGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB6C1"/>
+      <stop offset="100%" style="stop-color:#FF8FA3"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1565C0"/>
+      <stop offset="100%" style="stop-color:#0D47A1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#bgGrad)"/>
+
+  <!-- Piggy Bank Body -->
+  <ellipse cx="250" cy="280" rx="110" ry="90" fill="url(#pigGrad)" stroke="#E8778A" stroke-width="4"/>
+
+  <!-- Coin Slot -->
+  <rect x="215" y="170" width="70" height="12" rx="6" fill="#0D47A1" opacity="0.6"/>
+
+  <!-- Pig Ear Left -->
+  <ellipse cx="175" cy="210" rx="25" ry="30" fill="url(#pigGrad)" stroke="#E8778A" stroke-width="3" transform="rotate(-15 175 210)"/>
+  <ellipse cx="175" cy="210" rx="14" ry="18" fill="#FFD0D8"/>
+
+  <!-- Pig Ear Right -->
+  <ellipse cx="325" cy="210" rx="25" ry="30" fill="url(#pigGrad)" stroke="#E8778A" stroke-width="3" transform="rotate(15 325 210)"/>
+  <ellipse cx="325" cy="210" rx="14" ry="18" fill="#FFD0D8"/>
+
+  <!-- Eyes -->
+  <circle cx="215" cy="235" r="12" fill="#333"/>
+  <circle cx="285" cy="235" r="12" fill="#333"/>
+  <circle cx="218" cy="232" r="4" fill="white"/>
+  <circle cx="288" cy="232" r="4" fill="white"/>
+
+  <!-- Snout -->
+  <ellipse cx="250" cy="275" rx="35" ry="28" fill="#FFD0D8" stroke="#E8778A" stroke-width="3"/>
+  <circle cx="238" cy="272" r="5" fill="#E8778A"/>
+  <circle cx="262" cy="272" r="5" fill="#E8778A"/>
+
+  <!-- Mouth -->
+  <path d="M240 288 Q250 298 260 288" fill="none" stroke="#E8778A" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- CM Letters -->
+  <text x="250" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="42" fill="#0D47A1" letter-spacing="2">CM</text>
+
+  <!-- Tail -->
+  <path d="M360 250 Q400 230 390 190 Q385 180 375 185" fill="none" stroke="#E8778A" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Feet -->
+  <ellipse cx="200" cy="375" rx="22" ry="12" fill="#FFB6C1" stroke="#E8778A" stroke-width="3"/>
+  <ellipse cx="300" cy="375" rx="22" ry="12" fill="#FFB6C1" stroke="#E8778A" stroke-width="3"/>
+
+  <!-- Coins floating -->
+  <circle cx="150" cy="160" r="18" fill="#FFD700" stroke="#E6BE00" stroke-width="3"/>
+  <text x="150" y="166" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="14" fill="#B8960F">¥</text>
+
+  <circle cx="360" cy="150" r="15" fill="#FFD700" stroke="#E6BE00" stroke-width="2.5"/>
+  <text x="360" y="156" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="12" fill="#B8960F">€</text>
+</svg>
